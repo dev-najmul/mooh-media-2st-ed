@@ -1,0 +1,143 @@
+/* MOOH OFFER v24 — directly follows client-approved Audit editorial system. */
+.offer24{color:var(--ink);overflow:clip}
+.offer24 .audit16-hero-grid{grid-template-columns:minmax(0,1.03fr) minmax(405px,.95fr);gap:clamp(36px,4.5vw,85px);min-height:580px;padding-top:52px;padding-bottom:65px}
+.offer24 .audit16-hero h1{font-size:clamp(55px,5.8vw,88px);letter-spacing:-.078em;max-width:760px}
+.offer24 .audit16-hero-lead{font-size:17px;max-width:600px}
+.offer24 .audit16-breadcrumb{margin-bottom:36px}
+.offer24 .audit16-hero-foot{margin-top:36px}
+.offer24 .audit16-headrow h2{max-width:830px}
+.offer24 .audit16-headrow>p{font-size:16px;max-width:400px}
+.offer24 .audit16-focus-item h3{font-size:clamp(27px,2.55vw,40px)}
+.offer24 .audit16-focus-item p{font-size:15.5px}
+.offer24 .audit16-focus-top{margin-bottom:26px}
+.offer24 .audit16-focus-section{padding:91px 0 100px}
+.offer24 .audit16-report-section{padding:90px 0 100px}
+.offer24 .audit16-process-section{padding:92px 0 96px}
+.offer24 .audit16-faq-section{padding:86px 0 100px}
+.offer24 .audit16-local-section{min-height:438px}
+.offer24 .audit16-local-visual{min-height:420px}
+.offer24 .audit16-local-copy{padding-top:54px;padding-bottom:54px}
+.offer24 .audit16-local-copy h2{font-size:clamp(41px,4vw,64px)}
+.offer24 .audit16-next-section{padding:85px 0 94px}
+.offer24 .audit16-next-grid article{min-height:280px;padding:31px 35px 34px}
+.offer24 .audit16-next-grid article>span{margin-bottom:24px}
+.offer24 .audit16-next-grid h3{font-size:clamp(29px,3vw,46px);margin-bottom:12px}
+.offer24 .audit16-next-grid p{font-size:15px;margin-bottom:19px}
+.offer24 .audit16-next-header{margin-bottom:32px}
+.offer24 .audit16-report-grid{grid-template-columns:minmax(0,.9fr) minmax(0,1.05fr);gap:clamp(45px,6vw,105px)}
+.offer24 .audit16-report-copy h2{font-size:clamp(43px,4.5vw,67px)}
+.offer24 .audit16-report-copy>p{font-size:16.5px}
+.offer24 .audit16-report-benefits>div{font-size:14px;padding:14px 0}
+.offer24 .audit16-steps article{min-height:236px}
+.offer24 .audit16-steps article>span{margin-bottom:34px}
+.offer24 .audit16-steps h3{font-size:clamp(26px,2.7vw,37px)}
+.offer24 .audit16-section-kicker{margin-bottom:17px}
+.offer24 .audit16-faq-item summary{font-size:17px}
+.offer24 .audit16-faq-grid h2{max-width:480px}
+/* Hero visuals: same white & forest design grammar as approved Audit audit form, no arbitrary glass cards */
+.offer24-hero-art{min-width:0;min-height:440px;background:#f6faf6;position:relative;border:1px solid rgba(255,255,255,.3);box-shadow:20px 23px 0 rgba(3,28,19,.17);color:var(--forest)}
+.offer24-art-head{height:69px;display:flex;align-items:center;justify-content:space-between;gap:15px;padding:15px 24px;border-bottom:1px solid #d7e4d8;background:#fcfdfb}
+.offer24-art-head img{width:114px;height:auto;max-height:38px}
+.offer24-art-head span{font-size:10px;letter-spacing:.17em;font-weight:800;color:#698471}
+.offer24-art-inner{padding:29px 31px 30px}
+.offer24-art-index{display:block;font-size:10px;letter-spacing:.17em;font-weight:800;color:#709079;margin-bottom:20px}
+.offer24-art-inner h2{font-size:clamp(31px,2.9vw,43px);letter-spacing:-.064em;line-height:1.08;margin:0 0 22px;color:var(--forest)}
+.offer24-art-inner h2 em{font-style:normal;color:#809d87}
+.offer24-art-row{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:13px 0;border-top:1px solid #dbe6dc;font-size:14px;color:#355940;font-weight:650;line-height:1.35}
+.offer24-art-row .num{font-size:11px;letter-spacing:.12em;font-weight:850;color:var(--flame);flex:none}
+.offer24-art-bottom{display:flex;align-items:center;justify-content:space-between;gap:16px;background:#eaf1e9;border-top:1px solid #d7e4d8;padding:14px 24px;font-size:10px;letter-spacing:.12em;font-weight:800;color:#577563}
+.offer24-art-bottom i{width:34px;height:2px;background:var(--flame);display:block}
+.offer24-photo-panel{position:relative;min-height:440px;overflow:hidden}
+.offer24-photo-panel img{width:100%;height:440px;display:block;object-fit:cover;filter:saturate(.82)}
+.offer24-photo-panel::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(3,30,17,.76),transparent 55%)}
+.offer24-photo-label{position:absolute;z-index:1;left:27px;bottom:28px;right:30px;color:#fff}
+.offer24-photo-label b{display:block;font-size:11px;letter-spacing:.17em;color:#fe7345;margin-bottom:10px}
+.offer24-photo-label strong{display:block;font-size:clamp(27px,2.7vw,41px);letter-spacing:-.06em;line-height:1.07;max-width:420px}
+.offer24-growth-art{height:475px;display:grid;grid-template-columns:1.05fr .95fr;gap:7px;background:#092d1d;box-shadow:18px 19px 0 rgba(3,28,19,.16);overflow:hidden}
+.offer24-growth-art img{height:100%;width:100%;object-fit:cover;filter:contrast(1.05) saturate(.85)}
+.offer24-growth-art-left{position:relative;min-width:0}
+.offer24-growth-art-right{display:grid;grid-template-rows:1fr 1fr;gap:7px;min-width:0}
+.offer24-growth-art-right img{height:235px}
+.offer24-growth-art-label{position:absolute;left:17px;right:17px;bottom:17px;z-index:2;background:#0c3523;padding:18px 17px;color:#fff;border-top:2px solid var(--flame)}
+.offer24-growth-art-label strong{font-family:var(--heading);font-size:30px;line-height:1;letter-spacing:-.06em;color:#fff;display:block}
+.offer24-growth-art-label span{display:block;color:#b6d1bf;font-size:10px;letter-spacing:.17em;margin-top:10px;font-weight:800}
+.offer24-screen-art{min-height:454px;background:#edf3eb;box-shadow:18px 19px 0 rgba(3,28,19,.18);padding:22px;position:relative;overflow:hidden;border:1px solid #d4e3d7}
+.offer24-screen-window{background:#fff;border:1px solid #d8e1d8;box-shadow:0 12px 26px rgba(9,45,27,.1);width:94%;min-height:356px}
+.offer24-screen-nav{height:41px;border-bottom:1px solid #dbe6dc;display:flex;align-items:center;justify-content:space-between;padding:0 15px;font-size:10px;color:#617d69;font-weight:800;letter-spacing:.1em}
+.offer24-screen-dots{display:flex;gap:5px}.offer24-screen-dots i{display:block;width:7px;height:7px;border-radius:50%;background:#c6d7ca}
+.offer24-screen-contents{display:grid;grid-template-columns:.92fr 1fr;gap:14px;padding:18px;min-height:290px}
+.offer24-screen-copy{padding-top:16px}.offer24-screen-copy span{font-size:9px;font-weight:800;letter-spacing:.13em;color:#87a090}
+.offer24-screen-copy h3{font-size:clamp(24px,2.1vw,34px);line-height:1.03;letter-spacing:-.06em;margin:12px 0 17px;color:var(--forest)}
+.offer24-screen-button{display:inline-block;background:var(--flame);color:var(--ink);font-size:10px;font-weight:850;padding:11px 12px;border-radius:5px}
+.offer24-screen-contents img{width:100%;height:234px;object-fit:cover}
+.offer24-mini-phone{position:absolute;right:7px;bottom:4px;background:#fff;border:7px solid #0c3523;border-radius:24px;width:147px;height:230px;box-shadow:0 13px 35px rgba(12,53,35,.3);overflow:hidden}
+.offer24-mini-phone img{width:100%;height:100%;object-fit:cover}
+.offer24-spot-points{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.offer24-spot-points span{font-size:11px;font-weight:750;letter-spacing:.055em;color:#c9dbcf;border:1px solid rgba(190,215,196,.3);padding:9px 12px}
+.offer24-demo-sheet{background:#fff;border:1px solid #d2dfd4;box-shadow:18px 20px 0 #dce7dc;padding:29px 31px 28px;min-width:0}
+.offer24-demo-head{display:flex;align-items:center;justify-content:space-between;gap:15px;border-bottom:1px solid #dce7dd;padding-bottom:18px;margin-bottom:26px}
+.offer24-demo-head img{width:108px;height:auto}.offer24-demo-head span{font-size:9px;letter-spacing:.12em;font-weight:800;color:#79917f;text-align:right}
+.offer24-demo-sheet h3{font-size:clamp(28px,2.65vw,39px);line-height:1.09;letter-spacing:-.06em;color:var(--forest);margin:0 0 16px}
+.offer24-demo-sheet .sub{font-size:13px;color:#597362;line-height:1.6;margin:0 0 21px}
+.offer24-demo-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 0;border-top:1px solid #dce6dd;font-size:14px;color:#355a43}
+.offer24-demo-row b{font-size:11px;font-weight:850;color:var(--flame);letter-spacing:.08em}
+.offer24-demo-footer{margin:17px 0 0;padding-top:15px;border-top:1px solid #dce6dd;color:#869b8a;font-size:11px;line-height:1.6}
+.offer24-demo-image{height:90px;width:100%;object-fit:cover;margin-bottom:12px}
+.offer24-action-bullets{border-top:1px solid #cbd9ce;max-width:520px}
+.offer24-action-bullets>div{display:flex;align-items:center;gap:14px;padding:15px 0;border-bottom:1px solid #cbd9ce;font-size:14px;font-weight:700;color:#2d533b}
+.offer24-action-bullets i{font-style:normal;font-size:11px;color:var(--flame)}
+/* no fabricated performance metrics, no faux stars */
+@media(max-width:1250px){.offer24 .audit16-hero-grid{grid-template-columns:minmax(0,1fr) minmax(360px,.92fr);gap:35px}}
+@media(max-width:990px){.offer24 .audit16-hero-grid{grid-template-columns:1fr;gap:35px;padding:45px 0 60px}.offer24 .audit16-hero-copy{max-width:840px}.offer24-hero-art,.offer24-growth-art,.offer24-screen-art{width:min(100%,660px)}.offer24 .audit16-report-grid{grid-template-columns:1fr;gap:42px}.offer24 .audit16-report-copy{max-width:750px}}
+@media(max-width:700px){
+ .offer24 .audit16-hero-grid{padding:25px 0 45px;gap:30px}
+ .offer24 .audit16-breadcrumb{margin-bottom:27px}
+ .offer24 .audit16-hero h1{font-size:clamp(46px,11vw,66px);letter-spacing:-.075em}
+ .offer24 .audit16-hero-lead{font-size:16px;line-height:1.65}
+ .offer24 .audit16-hero-ctas{gap:18px}
+ .offer24 .audit16-hero-foot{margin-top:25px}
+ .offer24 .audit16-focus-section,.offer24 .audit16-process-section{padding:70px 0 75px}
+ .offer24 .audit16-report-section{padding:78px 0 83px}
+ .offer24 .audit16-faq-section,.offer24 .audit16-next-section{padding:72px 0 79px}
+ .offer24 .audit16-focus-item h3{font-size:clamp(26px,7.6vw,34px)}
+ .offer24 .audit16-focus-top{margin-bottom:20px}
+ .offer24 .audit16-steps article{min-height:0}
+ .offer24 .audit16-steps h3{font-size:clamp(26px,7.2vw,32px)}
+ .offer24 .audit16-local-visual{min-height:290px}
+ .offer24 .audit16-local-copy{padding-top:54px;padding-bottom:45px}
+ .offer24 .audit16-local-copy h2{font-size:clamp(40px,10vw,56px)}
+ .offer24 .audit16-local-copy p{font-size:16px}
+ .offer24 .audit16-next-grid article{min-height:0;padding:27px 24px}
+ .offer24 .audit16-next-grid article>span{margin-bottom:26px}
+ .offer24 .audit16-next-grid h3{font-size:clamp(31px,8vw,39px)}
+ .offer24 .audit16-faq-grid{gap:20px}
+ .offer24-hero-art{min-height:0;box-shadow:none}
+ .offer24-art-inner{padding:23px 21px}
+ .offer24-art-inner h2{font-size:clamp(31px,8vw,40px)}
+ .offer24-art-head{padding:15px 20px}
+ .offer24-art-bottom{padding:13px 20px}
+ .offer24-growth-art{height:370px;box-shadow:none}
+ .offer24-growth-art-right img{height:181px}
+ .offer24-growth-art-label{left:11px;bottom:11px;right:11px;padding:13px 12px}
+ .offer24-growth-art-label strong{font-size:24px}
+ .offer24-screen-art{min-height:365px;padding:12px;box-shadow:none}
+ .offer24-screen-window{min-height:300px}
+ .offer24-screen-contents{min-height:250px;padding:10px;gap:6px}
+ .offer24-screen-copy h3{font-size:clamp(22px,6.4vw,30px)}
+ .offer24-screen-contents img{height:190px}
+ .offer24-mini-phone{width:105px;height:168px;border-width:5px;right:2px;bottom:3px}
+ .offer24-demo-sheet{padding:22px 18px;box-shadow:8px 9px 0 #dce7dc}
+ .offer24-demo-sheet h3{font-size:clamp(28px,7.6vw,38px)}
+}
+
+.offer24-next-service{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:27px;font-size:11px;letter-spacing:.14em;color:#6b8574;font-weight:800}
+.offer24-next-service a{font-size:14px;letter-spacing:normal;color:var(--forest);border-bottom:1px solid #9db3a2;text-decoration:none;padding-bottom:4px}
+.offer24-next-service a:hover{border-bottom-color:var(--flame)}
+
+.offer24-next-service{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:27px;font-size:11px;letter-spacing:.14em;color:#6b8574;font-weight:800}
+.offer24-next-service a{font-size:14px;letter-spacing:normal;color:var(--forest);border-bottom:1px solid #9db3a2;text-decoration:none;padding-bottom:4px}
+.offer24-next-service a:hover{border-bottom-color:var(--flame)}
+
+.offer24-next-service{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:27px;font-size:11px;letter-spacing:.14em;color:#6b8574;font-weight:800}
+.offer24-next-service a{font-size:14px;letter-spacing:normal;color:var(--forest);border-bottom:1px solid #9db3a2;text-decoration:none;padding-bottom:4px}
+.offer24-next-service a:hover{border-bottom-color:var(--flame)}

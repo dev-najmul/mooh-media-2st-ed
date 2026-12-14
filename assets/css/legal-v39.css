@@ -1,0 +1,17 @@
+/* v39 — legal documents only. Shared styles remain untouched. */
+body.v39-legal-body{padding-bottom:0!important}
+.v39-legal-page{background:#fff;color:var(--body);padding:clamp(42px,5.5vw,82px) 0 clamp(60px,7vw,100px)}
+.v39-legal-document{width:min(calc(100% - 64px),960px);margin-inline:auto;overflow-wrap:anywhere}
+.v39-legal-document h1{font-family:var(--heading);font-weight:800;font-size:clamp(36px,4vw,56px);letter-spacing:-.055em;line-height:1.13;color:var(--forest);margin:0 0 22px}
+.v39-legal-document .v25-legal-note{background:none;border:0;border-radius:0;padding:0;margin:0 0 38px;color:#566b5e;font-size:14px;line-height:1.7;box-shadow:none}
+.v39-legal-document .v25-legal-note strong{font-size:13px;letter-spacing:0;text-transform:none;color:var(--forest)}
+.v39-legal-document section{border:0;padding:0;margin:0 0 30px;background:none;box-shadow:none}
+.v39-legal-document section:last-child{margin-bottom:0}
+.v39-legal-document h2{font-family:var(--heading);font-size:clamp(22px,2.15vw,27px);font-weight:750;letter-spacing:-.035em;line-height:1.3;color:var(--forest);margin:0 0 10px}
+.v39-legal-document section p,.v39-legal-document li{font-size:16px;line-height:1.8;color:var(--body);margin:0 0 10px}
+.v39-legal-document section p:last-child{margin-bottom:0}
+.v39-legal-document ul{padding-inline-start:22px;margin:10px 0}
+.v39-legal-document a{color:var(--forest);text-decoration:underline;text-underline-offset:3px}
+.v39-legal-document a:hover{color:var(--flame)}
+.v39-legal-document .v25-placeholder{padding:0;border:0;background:none;color:inherit;font-style:italic}
+@media(max-width:620px){.v39-legal-document{width:calc(100% - 40px)}.v39-legal-document h1{font-size:clamp(30px,8.4vw,39px);margin-bottom:18px}.v39-legal-document .v25-legal-note{margin-bottom:30px}.v39-legal-document h2{font-size:22px}.v39-legal-document section{margin-bottom:25px}.v39-legal-document section p,.v39-legal-document li{font-size:15px;line-height:1.75}}

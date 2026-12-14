@@ -1,0 +1,14 @@
+/* v37 — restrained, single-column confirmation, scoped to Merci. */
+.m37{background:#f7f9f6;color:var(--forest);overflow:clip}
+.m37-stage{display:grid;place-items:center;min-height:clamp(490px,66vh,650px);padding:64px 24px 60px;text-align:center;border-bottom:1px solid #dce4dd}
+.m37-content{width:100%;max-width:720px;margin:auto;display:flex;flex-direction:column;align-items:center}
+.m37-check{width:78px;height:78px;display:grid;place-items:center;border:1px solid #b9cebd;background:#e5eee5;border-radius:50%;color:var(--forest);margin-bottom:27px}
+.m37-check svg{width:35px;height:35px}
+.m37 h1{font-family:var(--heading);font-size:clamp(42px,4.5vw,65px);font-weight:800;letter-spacing:-.065em;line-height:1.08;margin:0 0 17px;text-wrap:balance;max-width:680px}
+.m37-lead{font-size:18px;line-height:1.65;color:#465e50;max-width:480px;margin:0 0 30px;text-wrap:pretty}
+.m37 .m37-home{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:54px;padding:14px 28px;text-decoration:none;border-radius:10px;font-weight:750;font-size:15px}
+.m37-home svg{width:18px;height:18px;flex:none;transition:transform .2s}
+.m37-home:hover svg{transform:translateX(-3px)}
+.m37-note{font-size:12px;line-height:1.5;color:#617568;margin:23px 0 0}
+@media(max-width:620px){.m37-stage{min-height:460px;padding:52px 22px}.m37-check{width:65px;height:65px;margin-bottom:23px}.m37-check svg{width:29px;height:29px}.m37 h1{font-size:clamp(35px,9.4vw,48px);margin-bottom:15px}.m37-lead{font-size:16px;margin-bottom:25px}.m37 .m37-home{min-height:52px;padding:13px 22px}.m37-note{margin-top:19px}}
+@media(prefers-reduced-motion:reduce){.m37-home svg{transition:none}}
